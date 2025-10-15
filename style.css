@@ -1,0 +1,53 @@
+body{
+    background-color: rgb(124, 192, 191);
+}
+.container {
+  width: 360px;
+  padding: 33px;
+  text-align: center;
+  background-color: rgb(242, 238, 238);
+  margin: 20px auto; /* Centers horizontally and adds top margin */
+  margin-top:200px;
+  border-radius: 10px; /* Optional: to make it look smoother */
+}
+
+h1{
+    color:rgb(8, 8, 8);
+    text-shadow:20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.inputs{
+    width: 270px;
+    padding: 30px;
+    border: radius 50px;
+    /* font-size:90px; */
+    outline:none;
+    
+    
+}
+button{
+    width:60px;
+    height: 30px;
+    cursor: pointer;
+    background-color:black;
+    color:white;
+    border: radius 10px;
+    outline:none;
+
+}
+ul {
+  list-style: none;
+  padding: 8px;
+  background: #f3f3f3;
+  margin-top: 10px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ul i {
+  color: red;
+  cursor: pointer;
+}
+
